@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SpiderVerse Booking</title>
+    <title>Metropolis Movie Booking</title>
 
     <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
-            background: linear-gradient(to right, #0f172a, #020617);
+            background: linear-gradient(to right, #0a1f44, #020617);
             color: white;
         }
 
         header {
-            background: #b91c1c;
+            background: #1d4ed8;
             padding: 15px;
             text-align: center;
             font-size: 26px;
@@ -28,7 +28,7 @@
         }
 
         h2 {
-            color: #ef4444;
+            color: #facc15;
         }
 
         .movies {
@@ -38,7 +38,7 @@
         }
 
         .card {
-            background: #1e293b;
+            background: #1e3a8a;
             border-radius: 12px;
             padding: 15px;
             text-align: center;
@@ -48,8 +48,8 @@
 
         .card:hover {
             transform: scale(1.05);
-            border: 2px solid #ef4444;
-            box-shadow: 0 0 15px red;
+            border: 2px solid #facc15;
+            box-shadow: 0 0 15px #facc15;
         }
 
         img {
@@ -61,7 +61,7 @@
             margin-top: 10px;
             padding: 10px;
             border: none;
-            background: #ef4444;
+            background: #dc2626;
             color: white;
             border-radius: 5px;
             cursor: pointer;
@@ -69,7 +69,7 @@
         }
 
         button:hover {
-            background: #b91c1c;
+            background: #991b1b;
         }
 
         .booking {
@@ -77,7 +77,7 @@
             background: #020617;
             padding: 20px;
             border-radius: 10px;
-            border: 1px solid #ef4444;
+            border: 1px solid #facc15;
         }
 
         input, select {
@@ -93,14 +93,14 @@
             padding: 10px;
             background: #020617;
             margin-top: 20px;
-            color: #ef4444;
+            color: #facc15;
         }
     </style>
 </head>
 <body>
 
 <header>
-    🕷️ SPIDER-VERSE MOVIE BOOKING 🕷️
+    🦸 METROPOLIS MOVIE BOOKING 🦸
 </header>
 
 <div class="container">
@@ -110,24 +110,24 @@
     <div class="movies">
 
         <div class="card">
-            <img src="https://wallpapercave.com/wp/wp8432279.jpg">
-            <h3>Spider-Man: No Way Home</h3>
-            <p>Action | Multiverse</p>
-            <button onclick="selectMovie('No Way Home')">Book Now</button>
+            <img src="https://wallpapercave.com/wp/wp2634221.jpg">
+            <h3>Man of Steel</h3>
+            <p>Action | Origin</p>
+            <button onclick="selectMovie('Man of Steel')">Book Now</button>
         </div>
 
         <div class="card">
-            <img src="https://wallpapercave.com/wp/wp12163492.jpg">
-            <h3>Into the Spider-Verse</h3>
-            <p>Animation | Sci-Fi</p>
-            <button onclick="selectMovie('Spider-Verse')">Book Now</button>
+            <img src="https://wallpapercave.com/wp/wp2634217.jpg">
+            <h3>Batman v Superman</h3>
+            <p>Action | Epic Clash</p>
+            <button onclick="selectMovie('Batman v Superman')">Book Now</button>
         </div>
 
         <div class="card">
-            <img src="https://wallpapercave.com/wp/wp12163493.jpg">
-            <h3>Across the Spider-Verse</h3>
-            <p>Multiverse | Action</p>
-            <button onclick="selectMovie('Across Spider-Verse')">Book Now</button>
+            <img src="https://wallpapercave.com/wp/wp2634233.jpg">
+            <h3>Justice League</h3>
+            <p>Superhero | Team</p>
+            <button onclick="selectMovie('Justice League')">Book Now</button>
         </div>
 
     </div>
@@ -156,7 +156,7 @@
 </div>
 
 <footer>
-    🕸️ With great power comes great responsibility 🕸️
+    🛡️ Truth • Justice • Hope 🛡️
 </footer>
 
 <script>
@@ -166,7 +166,7 @@
 
     function bookTicket(event) {
         event.preventDefault();
-        alert("🕷️ Booking Confirmed! Enjoy the Spider-Verse!");
+        alert("🦸 Booking Confirmed! Enjoy your movie in Metropolis!");
     }
 </script>
 
