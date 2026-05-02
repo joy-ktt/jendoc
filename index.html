@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpiderVerse Booking</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(to right, #0f172a, #020617);
+            color: white;
+        }
+
+        header {
+            background: #b91c1c;
+            padding: 15px;
+            text-align: center;
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px black;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #ef4444;
+        }
+
+        .movies {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            transition: 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            border: 2px solid #ef4444;
+            box-shadow: 0 0 15px red;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px;
+            border: none;
+            background: #ef4444;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #b91c1c;
+        }
+
+        .booking {
+            margin-top: 30px;
+            background: #020617;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #ef4444;
+        }
+
+        input, select {
+            padding: 10px;
+            margin: 8px 0;
+            width: 100%;
+            border-radius: 5px;
+            border: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #020617;
+            margin-top: 20px;
+            color: #ef4444;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    🕷️ SPIDER-VERSE MOVIE BOOKING 🕷️
+</header>
+
+<div class="container">
+
+    <h2>Now Showing</h2>
+
+    <div class="movies">
+
+        <div class="card">
+            <img src="https://wallpapercave.com/wp/wp8432279.jpg">
+            <h3>Spider-Man: No Way Home</h3>
+            <p>Action | Multiverse</p>
+            <button onclick="selectMovie('No Way Home')">Book Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://wallpapercave.com/wp/wp12163492.jpg">
+            <h3>Into the Spider-Verse</h3>
+            <p>Animation | Sci-Fi</p>
+            <button onclick="selectMovie('Spider-Verse')">Book Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://wallpapercave.com/wp/wp12163493.jpg">
+            <h3>Across the Spider-Verse</h3>
+            <p>Multiverse | Action</p>
+            <button onclick="selectMovie('Across Spider-Verse')">Book Now</button>
+        </div>
+
+    </div>
+
+    <div class="booking">
+        <h2>Book Your Ticket</h2>
+
+        <form onsubmit="bookTicket(event)">
+            <input type="text" id="movie" placeholder="Selected Movie" readonly>
+
+            <input type="text" placeholder="Your Name" required>
+
+            <select required>
+                <option value="">Select Seats</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+            </select>
+
+            <input type="date" required>
+
+            <button type="submit">Confirm Booking</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    🕸️ With great power comes great responsibility 🕸️
+</footer>
+
+<script>
+    function selectMovie(name) {
+        document.getElementById("movie").value = name;
+    }
+
+    function bookTicket(event) {
+        event.preventDefault();
+        alert("🕷️ Booking Confirmed! Enjoy the Spider-Verse!");
+    }
+</script>
+
+</body>
+</html>
