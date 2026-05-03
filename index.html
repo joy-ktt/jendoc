@@ -3,23 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Metropolis Movie Booking</title>
+    <title>Gotham Movie Booking</title>
 
     <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
-            background: linear-gradient(to right, #0a1f44, #020617);
-            color: white;
+            background: #000000;
+            color: #e5e7eb;
         }
 
         header {
-            background: #1d4ed8;
+            background: #111827;
             padding: 15px;
             text-align: center;
             font-size: 26px;
             font-weight: bold;
             letter-spacing: 2px;
+            color: #facc15;
             text-shadow: 2px 2px black;
         }
 
@@ -38,18 +39,18 @@
         }
 
         .card {
-            background: #1e3a8a;
+            background: #111827;
             border-radius: 12px;
             padding: 15px;
             text-align: center;
             transition: 0.3s;
-            border: 2px solid transparent;
+            border: 1px solid transparent;
         }
 
         .card:hover {
             transform: scale(1.05);
-            border: 2px solid #facc15;
-            box-shadow: 0 0 15px #facc15;
+            border: 1px solid #facc15;
+            box-shadow: 0 0 12px #facc15;
         }
 
         img {
@@ -61,15 +62,15 @@
             margin-top: 10px;
             padding: 10px;
             border: none;
-            background: #dc2626;
-            color: white;
+            background: #facc15;
+            color: black;
             border-radius: 5px;
             cursor: pointer;
             font-weight: bold;
         }
 
         button:hover {
-            background: #991b1b;
+            background: #eab308;
         }
 
         .booking {
@@ -88,6 +89,22 @@
             border: none;
         }
 
+        /* 🔥 Batmobile Section */
+        .batmobile {
+            margin-top: 40px;
+            padding: 20px;
+            background: #111827;
+            border-radius: 12px;
+            border: 1px solid #facc15;
+            text-align: center;
+        }
+
+        .batmobile img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
         footer {
             text-align: center;
             padding: 10px;
@@ -100,7 +117,7 @@
 <body>
 
 <header>
-    🦸 METROPOLIS MOVIE BOOKING 🦸
+    🦇 GOTHAM MOVIE BOOKING 🦇
 </header>
 
 <div class="container">
@@ -110,26 +127,33 @@
     <div class="movies">
 
         <div class="card">
-            <img src="https://wallpapercave.com/wp/wp2634221.jpg">
-            <h3>Man of Steel</h3>
-            <p>Action | Origin</p>
-            <button onclick="selectMovie('Man of Steel')">Book Now</button>
+            <img src="https://wallpapercave.com/wp/wp1945903.jpg">
+            <h3>The Dark Knight</h3>
+            <p>Action | Crime</p>
+            <button onclick="selectMovie('Dark Knight')">Book Now</button>
         </div>
 
         <div class="card">
-            <img src="https://wallpapercave.com/wp/wp2634217.jpg">
-            <h3>Batman v Superman</h3>
-            <p>Action | Epic Clash</p>
-            <button onclick="selectMovie('Batman v Superman')">Book Now</button>
+            <img src="https://wallpapercave.com/wp/wp1945898.jpg">
+            <h3>The Batman</h3>
+            <p>Detective | Thriller</p>
+            <button onclick="selectMovie('The Batman')">Book Now</button>
         </div>
 
         <div class="card">
-            <img src="https://wallpapercave.com/wp/wp2634233.jpg">
-            <h3>Justice League</h3>
-            <p>Superhero | Team</p>
-            <button onclick="selectMovie('Justice League')">Book Now</button>
+            <img src="https://wallpapercave.com/wp/wp1945912.jpg">
+            <h3>Batman Begins</h3>
+            <p>Origin | Action</p>
+            <button onclick="selectMovie('Batman Begins')">Book Now</button>
         </div>
 
+    </div>
+
+    <!-- 🦇 Batmobile Section -->
+    <div class="batmobile">
+        <h2>🚗 Batmobile</h2>
+        <p>Gotham's fastest ride. Available for VIP bookings.</p>
+        <img src="https://wallpapercave.com/wp/wp1945888.jpg" alt="Batmobile">
     </div>
 
     <div class="booking">
@@ -156,7 +180,7 @@
 </div>
 
 <footer>
-    🛡️ Truth • Justice • Hope 🛡️
+    🦇 I am vengeance. I am the night. I am Batman. 🦇
 </footer>
 
 <script>
@@ -166,7 +190,7 @@
 
     function bookTicket(event) {
         event.preventDefault();
-        alert("🦸 Booking Confirmed! Enjoy your movie in Metropolis!");
+        alert("🦇 Booking Confirmed! Welcome to Gotham!");
     }
 </script>
 
