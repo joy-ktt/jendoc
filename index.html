@@ -3,25 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gotham Movie Booking</title>
+    <title>Mushroom Kingdom Booking</title>
 
     <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
-            background: #000000;
-            color: #e5e7eb;
+            background: linear-gradient(to bottom, #60a5fa, #93c5fd);
+            color: #111827;
         }
 
         header {
-            background: #111827;
+            background: #dc2626;
             padding: 15px;
             text-align: center;
             font-size: 26px;
             font-weight: bold;
-            letter-spacing: 2px;
-            color: #facc15;
-            text-shadow: 2px 2px black;
+            color: white;
+            text-shadow: 2px 2px #000;
         }
 
         .container {
@@ -29,7 +28,7 @@
         }
 
         h2 {
-            color: #facc15;
+            color: #dc2626;
         }
 
         .movies {
@@ -39,18 +38,17 @@
         }
 
         .card {
-            background: #111827;
+            background: #fef3c7;
             border-radius: 12px;
             padding: 15px;
             text-align: center;
             transition: 0.3s;
-            border: 1px solid transparent;
+            border: 2px solid #facc15;
         }
 
         .card:hover {
             transform: scale(1.05);
-            border: 1px solid #facc15;
-            box-shadow: 0 0 12px #facc15;
+            box-shadow: 0 0 15px #facc15;
         }
 
         img {
@@ -62,23 +60,23 @@
             margin-top: 10px;
             padding: 10px;
             border: none;
-            background: #facc15;
-            color: black;
+            background: #16a34a;
+            color: white;
             border-radius: 5px;
             cursor: pointer;
             font-weight: bold;
         }
 
         button:hover {
-            background: #eab308;
+            background: #15803d;
         }
 
         .booking {
             margin-top: 30px;
-            background: #020617;
+            background: #fff;
             padding: 20px;
             border-radius: 10px;
-            border: 1px solid #facc15;
+            border: 2px dashed #dc2626;
         }
 
         input, select {
@@ -86,38 +84,38 @@
             margin: 8px 0;
             width: 100%;
             border-radius: 5px;
-            border: none;
+            border: 1px solid #ccc;
         }
 
-        /* 🔥 Batmobile Section */
-        .batmobile {
+        /* 🍄 Mario Coins Section */
+        .coins {
             margin-top: 40px;
-            padding: 20px;
-            background: #111827;
-            border-radius: 12px;
-            border: 1px solid #facc15;
             text-align: center;
+            padding: 20px;
+            background: #fef3c7;
+            border-radius: 12px;
+            border: 2px solid #facc15;
         }
 
-        .batmobile img {
-            max-width: 100%;
-            border-radius: 10px;
-            margin-top: 10px;
+        .coin {
+            display: inline-block;
+            margin: 10px;
+            font-size: 30px;
         }
 
         footer {
             text-align: center;
             padding: 10px;
-            background: #020617;
+            background: #dc2626;
             margin-top: 20px;
-            color: #facc15;
+            color: white;
         }
     </style>
 </head>
 <body>
 
 <header>
-    🦇 GOTHAM MOVIE BOOKING 🦇
+    🍄 MUSHROOM KINGDOM MOVIE BOOKING 🍄
 </header>
 
 <div class="container">
@@ -127,33 +125,35 @@
     <div class="movies">
 
         <div class="card">
-            <img src="https://wallpapercave.com/wp/wp1945903.jpg">
-            <h3>The Dark Knight</h3>
-            <p>Action | Crime</p>
-            <button onclick="selectMovie('Dark Knight')">Book Now</button>
+            <img src="https://wallpapercave.com/wp/wp11702729.jpg">
+            <h3>Super Mario Bros</h3>
+            <p>Adventure | Fun</p>
+            <button onclick="selectMovie('Mario Bros')">Book Now</button>
         </div>
 
         <div class="card">
-            <img src="https://wallpapercave.com/wp/wp1945898.jpg">
-            <h3>The Batman</h3>
-            <p>Detective | Thriller</p>
-            <button onclick="selectMovie('The Batman')">Book Now</button>
+            <img src="https://wallpapercave.com/wp/wp11702731.jpg">
+            <h3>Mario Kart Legends</h3>
+            <p>Racing | Action</p>
+            <button onclick="selectMovie('Mario Kart')">Book Now</button>
         </div>
 
         <div class="card">
-            <img src="https://wallpapercave.com/wp/wp1945912.jpg">
-            <h3>Batman Begins</h3>
-            <p>Origin | Action</p>
-            <button onclick="selectMovie('Batman Begins')">Book Now</button>
+            <img src="https://wallpapercave.com/wp/wp11702733.jpg">
+            <h3>Luigi’s Mansion</h3>
+            <p>Adventure | Comedy</p>
+            <button onclick="selectMovie('Luigi Mansion')">Book Now</button>
         </div>
 
     </div>
 
-    <!-- 🦇 Batmobile Section -->
-    <div class="batmobile">
-        <h2>🚗 Batmobile</h2>
-        <p>Gotham's fastest ride. Available for VIP bookings.</p>
-        <img src="https://wallpapercave.com/wp/wp1945888.jpg" alt="Batmobile">
+    <!-- 🍄 Coins Section -->
+    <div class="coins">
+        <h2>💰 Collect Coins</h2>
+        <div class="coin">🪙</div>
+        <div class="coin">🪙</div>
+        <div class="coin">🪙</div>
+        <div class="coin">🪙</div>
     </div>
 
     <div class="booking">
@@ -180,7 +180,7 @@
 </div>
 
 <footer>
-    🦇 I am vengeance. I am the night. I am Batman. 🦇
+    🎮 Let’s-a go! Enjoy your movie 🍄
 </footer>
 
 <script>
@@ -190,7 +190,7 @@
 
     function bookTicket(event) {
         event.preventDefault();
-        alert("🦇 Booking Confirmed! Welcome to Gotham!");
+        alert("🍄 Booking Confirmed! Enjoy your adventure!");
     }
 </script>
 
